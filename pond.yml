@@ -15,6 +15,8 @@ apps:
     repo: ajdunevent/Cajole
   net.dunevent.Charges:
     repo: ajdunevent/Charges
+  net.dunevent.Islands:
+    repo: ajdunevent/Islands
   net.dunevent.Lithidion:
     repo: ajdunevent/Lithidion
   net.dunevent.NightManager:
