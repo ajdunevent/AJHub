@@ -19,6 +19,8 @@ apps:
     repo: ajdunevent/Islands
   net.dunevent.Lithidion:
     repo: ajdunevent/Lithidion
+  net.dunevent.MachinesVsMachines:
+    repo: ajdunevent/MvM
   net.dunevent.NightManager:
     repo: ajdunevent/NightManager
   net.dunevent.Owlet:
