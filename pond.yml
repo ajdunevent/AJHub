@@ -27,6 +27,8 @@ apps:
     repo: ajdunevent/Owlet
   net.dunevent.Paradon:
     repo: ajdunevent/Paradon
+  net.dunevent.Perplexical:
+    repo: ajdunevent/Perplexical
   net.dunevent.Phodder:
     repo: ajdunevent/Phodder
   #net.dunevent.Piopio:
