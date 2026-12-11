@@ -31,8 +31,8 @@ apps:
     repo: ajdunevent/Perplexical
   net.dunevent.Phodder:
     repo: ajdunevent/Phodder
-  #net.dunevent.Piopio:
-  #  repo: ajdunevent/Piopio
+  net.dunevent.Piopio:
+    repo: ajdunevent/Piopio
   #net.dunevent.Ralf:
   #  repo: ajdunevent/Ralf
   net.dunevent.Ringmaster:
