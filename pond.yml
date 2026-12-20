@@ -33,6 +33,8 @@ apps:
     repo: ajdunevent/Phodder
   net.dunevent.Piopio:
     repo: ajdunevent/Piopio
+  #net.dunevent.Pont:
+    #repo: ajdunevent/Pont
   net.dunevent.Ralf:
     repo: ajdunevent/Ralf
   net.dunevent.Ringmaster:
@@ -43,5 +45,7 @@ apps:
     repo: ajdunevent/Salutations
   net.dunevent.Sanctum:
     repo: ajdunevent/Sanctum
+  net.dunevent.Tasku:
+    repo: ajdunevent/Tasku
   net.dunevent.Vexed:
     repo: ajdunevent/Vexed
