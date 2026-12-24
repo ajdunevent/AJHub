@@ -45,6 +45,8 @@ apps:
     repo: ajdunevent/Salutations
   net.dunevent.Sanctum:
     repo: ajdunevent/Sanctum
+  net.dunevent.Still:
+    repo: ajdunevent/Still
   net.dunevent.Tasku:
     repo: ajdunevent/Tasku
   net.dunevent.Vexed:
